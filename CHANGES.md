@@ -3,6 +3,14 @@
 All notable changes, newest first, one dated entry per change with a Rollback line. `deploy/install.sh` applies an
 update in place; the database, `/etc/domin.env` and certificates stay.
 
+## 2026-12-07: Dependency updates
+
+- `deploy/requirements.txt`: cryptography 50.0.2 -> 51.0.1, fastapi 0.162.7 -> 0.165.2, uvicorn 0.54.0 -> 0.55.0,
+  httpx 0.28.1 -> 0.29.0, pydantic 2.14.3 -> 2.14.4, pydantic_core 2.50.4 -> 2.50.5, certifi 2026.10.23 ->
+  2026.11.20, idna 3.20 -> 3.21, fonttools 4.68.0 -> 4.69.1, opentelemetry-api 1.45.2 -> 1.46.1, annotated-doc 0.0.6
+  -> 0.0.7. Same package set; hashes regenerated from PyPI. pip-audit: no known vulnerabilities before or after.
+- Rollback: `git revert` this commit, then `deploy/install.sh` again.
+
 ## 2026-11-18: WHOIS route
 
 - Settings > Routes > Shared settings: "WHOIS route" for the domain info card's WHOIS look-ups (port 43): Direct
